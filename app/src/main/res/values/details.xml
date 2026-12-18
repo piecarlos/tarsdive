@@ -1,0 +1,14 @@
+<resources>
+    <string name="details_language">Language</string>
+    <string name="details_link">Connection</string>
+    <string name="details_last_turn">Last conversation</string>
+    <string name="details_screen_attached">Screen context attached to the last voice note: %1$d characters</string>
+    <string name="details_screen_none">No screen context was attached to the last voice note</string>
+    <string name="details_screen_refused">The server refused the note with the screen attachment; it was resent with audio only</string>
+    <string name="details_confirm_forget">Forget this pairing? You will need to pair again to reconnect.</string>
+    <string name="details_keep">Keep pairing</string>
+    <string name="language_portuguese" translatable="false">Português</string>
+    <string name="language_english" translatable="false">English</string>
+    <string name="language_japanese" translatable="false">日本語</string>
+    <string name="details_battery_action">Allow background running (battery)</string>
+</resources>

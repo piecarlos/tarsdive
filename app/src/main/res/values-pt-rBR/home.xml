@@ -1,0 +1,11 @@
+<resources>
+    <string name="home_phase_ready">Pronto para falar</string>
+    <string name="home_phase_setup">Configurar o TarsDive</string>
+    <string name="home_phase_off">Conexão desligada</string>
+    <string name="home_phase_paused">Acesso pausado</string>
+    <string name="home_phase_working">O Tars está trabalhando</string>
+    <string name="home_send">Enviar</string>
+    <string name="home_start">Preparar e esperar</string>
+    <string name="avatar_show">Mostrar o avatar</string>
+    <string name="avatar_hide">Guardar o avatar</string>
+</resources>

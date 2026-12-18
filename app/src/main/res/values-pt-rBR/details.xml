@@ -1,0 +1,11 @@
+<resources>
+    <string name="details_language">Idioma</string>
+    <string name="details_link">Conexão</string>
+    <string name="details_last_turn">Última conversa</string>
+    <string name="details_screen_attached">Contexto da tela anexado à última nota de voz: %1$d caracteres</string>
+    <string name="details_screen_none">Nenhum contexto de tela foi anexado à última nota de voz</string>
+    <string name="details_screen_refused">O servidor recusou a nota com o anexo da tela; ela foi reenviada só com o áudio</string>
+    <string name="details_confirm_forget">Esquecer este pareamento? Você vai precisar parear de novo para reconectar.</string>
+    <string name="details_keep">Manter pareamento</string>
+    <string name="details_battery_action">Permitir rodar em segundo plano (bateria)</string>
+</resources>
