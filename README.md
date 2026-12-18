@@ -23,6 +23,22 @@ Do this consciously, understanding what you are granting. **Test it first on a p
 
 Some government apps may stop working when an accessibility service from an app installed outside the Play Store is active. In our testing, putting such an app inside the Motorola secure folder made it work normally again. Your mileage may vary — test before you depend on it.
 
+## 🇧🇷 Aviso para brasileiros: aplicativos do governo
+
+Se você é brasileiro, **não utilize o TarsDive em um telefone que tenha aplicativos do governo instalados**. Alguns aplicativos governamentais e bancários detectam o serviço de acessibilidade de um app instalado fora da Play Store e podem deixar de funcionar nesse aparelho. Exemplos:
+
+- **Caixa** (incluindo o novo app da Caixa);
+- **Loterias Caixa**;
+- **CNH Digital**;
+- **Carteira de Trabalho Digital**;
+- e outros aplicativos governamentais ou bancários sensíveis no mesmo espírito.
+
+Se você usa esses aplicativos, **não use esse telefone para testar o TarsDive**. Além de o aplicativo poder parar de funcionar, o telefone pode ficar **marcado por 24 a 48 horas pelos servidores da Caixa** (e possivelmente pelos de outros serviços), mesmo depois de desativar a acessibilidade.
+
+Se isso acontecer, o aplicativo governamental pode funcionar normalmente dentro de uma **pasta segura**: a pasta segura do Motorola permite isso, e a Samsung também tem a **Pasta Segura (Secure Folder)**. Existem ainda aplicativos de terceiros que criam uma espécie de outra tela inicial separada do telefone, e os aplicativos funcionam lá dentro — são exemplos de terceiros, avalie por conta própria antes de usar qualquer um deles.
+
+Reforçando o aviso acima: **teste primeiro em um telefone sem aplicativos sensíveis instalados**. É a forma recomendada de começar.
+
 ## Everything here is official
 
 There is nothing under the table in this project:
